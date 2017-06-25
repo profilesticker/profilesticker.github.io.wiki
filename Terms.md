@@ -1,1 +1,25 @@
-Terms
+These terms and conditions create a contract between you and Profile Sticker. Please read the terms carefully. By using Profile Sticker you confirm your understanding and acceptance of the terms.   
+
+### Limitation of liability   
+Profile Sticker does not guarantee, represent, or warrant that your use of the services will be uninterrupted or error-free, and you agree that from time to time Profile Sticker may remove the services for indefinite periods of time, cancel the services at any time, or otherwise limit or disable your access to the services without notice to you.   
+
+You expressly agree that your use of, or inability to use, the services is at your sole risk. The services and all content delivered to you through the services are (except as expressly stated by Profile Sticker) provided "as is" and "as available" for your use, without warranties of any kind, either express or implied, fitness for a particular purpose, title, and non-infringement. Because some jurisdictions do not allow the exclusion of implied warranties, the above exclusion of implied warranties may not apply to you.  
+
+In no case shall Profile Sticker be liable for any direct, indirect, incidental, punitive, special, or consequential damages arising from your use of any of the services or for any other claim related in any way to your use of the services and/or content, including, but not limited to, any errors or omissions in any content, or any loss or damage of any kind incurred as a result of the use of any content posted, transmitted, or otherwise made available via the services, even if advised of their possibility. Because some countries, states or jurisdictions do not allow the exclusion or the limitation of liability for consequential or incidental damages, in such countries, states or jurisdictions, Profile Sticker's liability shall be limited to the extent such limitation is permitted by law.
+
+Profile Sticker does not represent or guarantee that the services will be free from loss, corruption, attack, viruses, interference, hacking, or other security intrusion, and you hereby release Profile Sticker from any liability relating thereto. You shall be responsible for backing up your own system, including any content acquired or rented through the services.
+
+Profile Sticker is not responsible for data charges you may incur for downloading or consuming over a data connection.
+
+### Links to other sites   
+We sometimes provide referrals to and links to other World Wide Web sites from our site. Such a link should not be seen as an endorsement (unless otherwise clearly stated), approval or agreement with any information or resources offered at sites you can access through our site. If in doubt, always check the Uniform Resource Locator (URL) address provided in your WWW browser to see if you are still in a Profile Sticker operated site or have moved to another site. Profile Sticker is not responsible for the content or practices of third party sites that may be linked to our site. When Profile Sticker provides links or references to other Web sites, no inference or assumption should be made and no representation should be inferred that Profile Sticker is connected with, operates or controls these Web sites. Any approved link must not represent in any way, either explicitly or by implication, that you have received the endorsement, sponsorship or support of any Profile Sticker site or endorsement, sponsorship or support of Profile Sticker. 
+
+### Content   
+All copyright, trade marks, the Profile Sticker logo, the Profile Sticker name, design rights, patents and other intellectual property rights (registered and unregistered) in and on Profile Sticker belong to Profile Sticker and/or third parties (which may include you or other users). Profile Sticker reserves all of its rights. Nothing in the Terms grants you a right or license to use any trade mark, design right or copyright owned or controlled by the BBC or any other third party except as expressly provided in the Terms.
+
+While contributing new content, you acknowledge that you are responsible for any submission you make. This means that you (and not we) have full responsibility for the message, including its legality, reliability, appropriateness, originality, and copyright. 
+
+### Suspension or termination of services   
+Profile Sticker reserves the right to terminate or suspend its service/part of service at any time without notifying it users. Upon termination, Profile Sticker may destroy any third party content but do not in any way promise that the materials will remain available to you. Profile Sticker may modify these Terms of Use at any time, simply by updating this posting and without notice to you. This is the ENTIRE agreement regarding all the matters that have been discussed. 
+
+If you need any information in specific please feel free to write to us at: legal [at] profilesticker [dot] net
