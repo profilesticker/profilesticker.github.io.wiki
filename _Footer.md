@@ -1,0 +1,1 @@
+Profile Sticker (c) 2017 Clyde D'Souza
