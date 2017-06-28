@@ -1,4 +1,4 @@
-Developed by Clyde D'Souza
+Developed by Clyde D'Souza https://clydedsouza.net/   
 
 ### General image credits   
 [Unsplash.com](https://unsplash.com/),   
@@ -35,7 +35,7 @@ One Drop https://www.onedrop.org/en/
 Carnival image <a href="http://www.freepik.com">Designed by Freepik</a>   
 Tomatoes for Tomatino <a href="http://www.freepik.com">Designed by Freepik</a>  
 
-**Mr.Bean**
+**Mr.Bean**    
 Mr.Bean © Tiger Aspect Productions http://www.mrbean.com/   
 
 **Spotify hits**    
