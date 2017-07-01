@@ -42,7 +42,8 @@ Credits for designs under each category. Best effort is being made to give the c
 * Spotify (c) Spotify AB https://www.spotify.com/   
 * Attention by Charlie Puth Artist Partner Group, Inc https://www.youtube.com/watch?v=vxUBYHz_q1I   
 * That's what I like by Bruno Mars https://www.youtube.com/watch?v=PMivT7MJ41M       
-  
+* Kiss Me Quick by Nathan Skyes (c) Global Entertainment https://www.youtube.com/watch?v=0tj4ye_3fAQ       
+
 **Festivals**   
 * Images from Openclipart.org   
 
@@ -59,6 +60,10 @@ Credits for designs under each category. Best effort is being made to give the c
 * Baywatch 2017 (c) http://www.paramount.com/   
 * Titanic (c) 20th Century Fox, Paramount Pictures   
 * Suicide Squad (c) DC Comics http://www.dccomics.com/   
-   
+
+**Zodiac**   
+* Caring family designed by <a href="http://www.freepik.com">Designed by Freepik</a>   
+* Ambitious businessman with a flag designed by <a href="http://www.freepik.com">Designed by Dooder / Freepik</a>    
+  
 **Profile Sticker**   
 * Profile Sticker (c) Clyde D'Souza https://clydedsouza.net/   
