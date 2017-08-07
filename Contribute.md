@@ -1,7 +1,9 @@
+Interested in contributing? Here are the details to make it easier for you to contribute. Feel free to get in touch with us directly if anything is unclear.   
+ 
 ### For designers   
 If you wish to contribute a new sticker to Profile Sticker, please follow one of the below mentioned methods to submit your design to us. Either way, each design will be reviewed and added to the next update to the website.        
 
-Also read: [Why contribute to Profile Sticker](https://github.com/profilesticker/profilesticker.github.io/wiki/Why-contribute)   
+Also read: [Why contribute to Profile Sticker?](https://github.com/profilesticker/profilesticker.github.io/wiki/Why-contribute)   
 
 **Option 1: Creating a GitHub issue**   
 * Create a GitHub account if you don't have one. If you do, login to GitHub and navigate to the *issues* page of Profile Sticker at https://github.com/profilesticker/profilesticker.github.io/issues    
@@ -31,7 +33,9 @@ Also read: [Why contribute to Profile Sticker](https://github.com/profilesticker
 ### For design institutes   
 We would love to collaborate with design institutes so that they encourage and recommend their students to challenge themselves and create and contribute stickers on different categories and themes to Profile Sticker. This gives a chance for the students to gain practical exposure by involving themselves in something creative and see other people use their stickers on their profile pictures. The students also get some credibility for their online work as each sticker created by the student is linked back to the students online portfolio/website.      
 
-Also read: [Why contribute to Profile Sticker](https://github.com/profilesticker/profilesticker.github.io/wiki/Why-contribute#for-design-institutes)         
+Please get in touch with us directly via email: contribute [at] profilesticker [dot] net    
+
+Also read: [Why contribute to Profile Sticker?](https://github.com/profilesticker/profilesticker.github.io/wiki/Why-contribute#for-design-institutes)         
    
 ----
   
