@@ -1,5 +1,8 @@
 Developed by Clyde D'Souza https://clydedsouza.net/   
 
+### Special thanks to   
+Biswajit Mishra, Pooja Shirke and Durvesh Naik.
+
 ### General image credits   
 * [Unsplash.com](https://unsplash.com/)   
 * [Open Clipart](https://openclipart.org/)   
